@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taniiseiya.github.io/zenei-tokyo/sitemap.xml
